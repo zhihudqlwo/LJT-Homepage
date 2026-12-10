@@ -155,6 +155,7 @@ exclude:
   - .github
   - .jekyll-assets-cache
   - .sass-cache
+  - _posts
   - assets/js/_main.js
   - assets/js/plugins
   - assets/js/vendor
@@ -199,19 +200,19 @@ kramdown:
   smart_quotes: lsquo,rsquo,ldquo,rdquo
   enable_coderay: false
 
-# Collections
+# Collections; unused template collections are not published
 collections:
   teaching:
-    output: true
+    output: false
     permalink: /:collection/:path/
   publications:
     output: true
     permalink: /:collection/:path/
   portfolio:
-    output: true
+    output: false
     permalink: /:collection/:path/
   talks:
-    output: true
+    output: false
     permalink: /:collection/:path/
 
 # Page and collection defaults
