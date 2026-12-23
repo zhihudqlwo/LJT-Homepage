@@ -34,30 +34,30 @@ Research experience
 
 Publications
 ======
-(*Full list is also available on the [publications page]({{ site.baseurl }}/publications/).*)
+(*A full list is also available on the [publications page]({{ site.baseurl }}/publications/).* My name is in **bold**.)
 
-1. **[SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond]({{ site.baseurl }}/publication/synlogic-verifiable-reasoning-data)**
-   **Junteng Liu**, Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He
+1. **[SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond]({{ site.baseurl }}/publication/synlogic-verifiable-reasoning-data)**<br/>
+   **Junteng Liu**, Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He<br/>
    *arXiv*, 2025. (First author; code available on GitHub)
 
-2. **[On the Perception Bottleneck of VLMs for Chart Understanding]({{ site.baseurl }}/publication/perception-bottleneck-of-vlms-for-chart-understanding)**
-   **Junteng Liu**, Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He
+2. **[On the Perception Bottleneck of VLMs for Chart Understanding]({{ site.baseurl }}/publication/perception-bottleneck-of-vlms-for-chart-understanding)**<br/>
+   **Junteng Liu**, Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He<br/>
    *arXiv*, 2025. (First author; code available in the Vision4Chart GitHub repository)
 
-3. **[On the Universal Truthfulness Hyperplane Inside LLMs]({{ site.baseurl }}/publication/universal-truthfulness-hyperplane-inside-llms)**
-   **Junteng Liu**, Shiqi Chen, Yu Cheng, Junxian He
+3. **[On the Universal Truthfulness Hyperplane Inside LLMs]({{ site.baseurl }}/publication/universal-truthfulness-hyperplane-inside-llms)**<br/>
+   **Junteng Liu**, Shiqi Chen, Yu Cheng, Junxian He<br/>
    *EMNLP 2024*. (First author; code available in the Universal_Truthfulness_Hyperplane GitHub repository)
 
-4. **[In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation]({{ site.baseurl }}/publication/in-context-sharpness-as-alerts)**
-   Shiqi Chen, Miao Xiong, **Junteng Liu**, Zhengxuan Wu, Teng Xiao, Siyang Gao, Junxian He
+4. **[In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation]({{ site.baseurl }}/publication/in-context-sharpness-as-alerts)**<br/>
+   Shiqi Chen, Miao Xiong, **Junteng Liu**, Zhengxuan Wu, Teng Xiao, Siyang Gao, Junxian He<br/>
    *ICML 2024*.
 
-5. **[C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models]({{ site.baseurl }}/publication/c-eval-chinese-evaluation-suite-for-foundation-models)**
-   Yuzhen Huang, Yuzhuo Bai, Zhihao Zhu, Junlei Zhang, Jinghan Zhang, Tangjun Su, **Junteng Liu**, Chuancheng Lv, Yikai Zhang, Jiayi Lei, Yao Fu, Maosong Sun, Junxian He
+5. **[C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models]({{ site.baseurl }}/publication/c-eval-chinese-evaluation-suite-for-foundation-models)**<br/>
+   Yuzhen Huang, Yuzhuo Bai, Zhihao Zhu, Junlei Zhang, Jinghan Zhang, Tangjun Su, **Junteng Liu**, Chuancheng Lv, Yikai Zhang, Jiayi Lei, Yao Fu, Maosong Sun, Junxian He<br/>
    *NeurIPS 2023*.
 
-6. **[Composing Parameter-Efficient Modules with Arithmetic Operations]({{ site.baseurl }}/publication/composing-parameter-efficient-modules-with-arithmetic-operations)**
-   Jinghan Zhang, Shiqi Chen, **Junteng Liu**, Junxian He
+6. **[Composing Parameter-Efficient Modules with Arithmetic Operations]({{ site.baseurl }}/publication/composing-parameter-efficient-modules-with-arithmetic-operations)**<br/>
+   Jinghan Zhang, Shiqi Chen, **Junteng Liu**, Junxian He<br/>
    *NeurIPS 2023*.
 
 Honors and awards
